@@ -17,6 +17,7 @@ I am currently open to opportunities in IT support, information systems, and cyb
 
 | Project | Focus |
 |---|---|
+| [Windows Event Log Forensics](https://github.com/tonymarveljr/windows-event-log-forensics) | Analysis of 27,748 Windows events, SHA-256 evidence verification, authentication analysis, and cross-log correlation using PowerShell |
 | [Windows Forensics: File Recovery Lab](https://github.com/tonymarveljr/windows-forensics-file-recovery-lab) | Windows file recovery and forensic examination |
 | [Windows Volatile Evidence and Registry Forensics](https://github.com/tonymarveljr/windows-volatile-evidence-registry-forensics) | Volatile evidence collection and Windows registry analysis |
 
