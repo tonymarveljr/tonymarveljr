@@ -40,20 +40,21 @@ The following skills reflect experience developed through academic coursework, h
 
 **University of Phoenix**
 
-Bachelor of Science in Cybersecurity
+Bachelor of Science in Cybersecurity (In Progress)
 
 - Expected graduation: May 2027
-- GPA: 3.99
+- GPA: 3.98
+- President's List (2025, 2026)
 
 ## Certifications and Training
 
 - Google Cybersecurity Professional Certificate
 - EC-Council Certified Secure Computer User (CSCU)
-- Microsoft SIMnet Word, Excel, and PowerPoint White Belt credentials
+- McGraw Hill SIMnet Essential Skills credentials in Microsoft Word, Excel, and PowerPoint
 
 ## Additional Technical Projects
 
-My independent technical interests include software recompilation, reverse engineering, compatibility testing, debugging, and application development.
+My independent technical interests include software recompilation, reverse engineering, compatibility testing, debugging, and application development. These repositories include upstream-based work; refer to each project's documentation and licenses for attribution.
 
 - [Urbz Recomp](https://github.com/tonymarveljr/urbz-recomp)
 - [Castaways Recompiled](https://github.com/tonymarveljr/Castaways-Recompiled)
@@ -86,7 +87,3 @@ My independent technical interests include software recompilation, reverse engin
 - Network infrastructure and security
 - Digital forensics and incident response
 - Security automation and scripting
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/tony-marvel)
